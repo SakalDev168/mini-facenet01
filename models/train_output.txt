@@ -1,0 +1,55 @@
+train images 300  val (new people) images 50  test (new people) images 50
+parameters: 598,816   device: cpu
+ep   1 | loss 0.327 active 0.98 | d+ 1.50 d- 1.60 | val acc 0.690 @t=0.11 | test-people acc 0.729 @t=0.35 | 20s
+ep   2 | loss 0.308 active 0.97 | d+ 1.48 d- 1.63 | val acc 0.657 @t=0.08 | test-people acc 0.656 @t=1.39 | 42s
+ep   3 | loss 0.306 active 0.95 | d+ 1.47 d- 1.64 | val acc 0.823 @t=0.20 | test-people acc 0.742 @t=1.36 | 63s
+ep   4 | loss 0.296 active 0.96 | d+ 1.50 d- 1.67 | val acc 0.657 @t=0.65 | test-people acc 0.662 @t=0.28 | 82s
+ep   5 | loss 0.295 active 0.95 | d+ 1.51 d- 1.70 | val acc 0.720 @t=0.15 | test-people acc 0.721 @t=0.13 | 103s
+ep   6 | loss 0.289 active 0.95 | d+ 1.37 d- 1.58 | val acc 0.734 @t=0.47 | test-people acc 0.692 @t=0.46 | 121s
+ep   7 | loss 0.299 active 0.95 | d+ 1.29 d- 1.48 | val acc 0.764 @t=0.19 | test-people acc 0.734 @t=0.31 | 140s
+ep   8 | loss 0.292 active 0.96 | d+ 1.23 d- 1.42 | val acc 0.703 @t=0.16 | test-people acc 0.704 @t=2.62 | 160s
+ep   9 | loss 0.285 active 0.95 | d+ 1.21 d- 1.43 | val acc 0.718 @t=0.03 | test-people acc 0.717 @t=0.13 | 179s
+ep  10 | loss 0.287 active 0.94 | d+ 1.09 d- 1.33 | val acc 0.691 @t=0.26 | test-people acc 0.712 @t=0.34 | 197s
+ep  11 | loss 0.283 active 0.95 | d+ 1.18 d- 1.40 | val acc 0.767 @t=0.24 | test-people acc 0.721 @t=0.27 | 217s
+ep  12 | loss 0.284 active 0.96 | d+ 1.13 d- 1.33 | val acc 0.675 @t=0.20 | test-people acc 0.700 @t=0.29 | 238s
+ep  13 | loss 0.283 active 0.94 | d+ 0.97 d- 1.22 | val acc 0.768 @t=0.88 | test-people acc 0.738 @t=0.84 | 259s
+ep  14 | loss 0.290 active 0.95 | d+ 1.00 d- 1.21 | val acc 0.760 @t=0.03 | test-people acc 0.727 @t=0.12 | 279s
+ep  15 | loss 0.277 active 0.95 | d+ 0.96 d- 1.20 | val acc 0.760 @t=0.10 | test-people acc 0.706 @t=0.44 | 299s
+ep  16 | loss 0.278 active 0.94 | d+ 0.90 d- 1.15 | val acc 0.744 @t=1.06 | test-people acc 0.732 @t=0.17 | 320s
+ep  17 | loss 0.271 active 0.93 | d+ 0.83 d- 1.13 | val acc 0.774 @t=0.44 | test-people acc 0.767 @t=0.73 | 342s
+ep  18 | loss 0.273 active 0.94 | d+ 0.78 d- 1.04 | val acc 0.712 @t=0.86 | test-people acc 0.732 @t=0.61 | 364s
+ep  19 | loss 0.253 active 0.90 | d+ 0.73 d- 1.13 | val acc 0.782 @t=0.68 | test-people acc 0.728 @t=0.48 | 386s
+ep  20 | loss 0.245 active 0.89 | d+ 0.68 d- 1.11 | val acc 0.786 @t=0.35 | test-people acc 0.733 @t=0.49 | 409s
+ep  21 | loss 0.222 active 0.83 | d+ 0.64 d- 1.26 | val acc 0.759 @t=0.61 | test-people acc 0.752 @t=0.45 | 433s
+ep  22 | loss 0.227 active 0.84 | d+ 0.65 d- 1.25 | val acc 0.762 @t=0.28 | test-people acc 0.736 @t=0.17 | 455s
+ep  23 | loss 0.211 active 0.82 | d+ 0.61 d- 1.26 | val acc 0.819 @t=0.84 | test-people acc 0.774 @t=0.58 | 477s
+ep  24 | loss 0.194 active 0.76 | d+ 0.58 d- 1.42 | val acc 0.818 @t=0.69 | test-people acc 0.772 @t=0.74 | 498s
+ep  25 | loss 0.191 active 0.75 | d+ 0.57 d- 1.46 | val acc 0.818 @t=0.34 | test-people acc 0.699 @t=0.17 | 521s
+ep  26 | loss 0.179 active 0.74 | d+ 0.53 d- 1.46 | val acc 0.758 @t=0.31 | test-people acc 0.717 @t=0.19 | 542s
+ep  27 | loss 0.176 active 0.71 | d+ 0.55 d- 1.56 | val acc 0.793 @t=0.79 | test-people acc 0.707 @t=0.52 | 563s
+ep  28 | loss 0.171 active 0.69 | d+ 0.51 d- 1.60 | val acc 0.842 @t=0.53 | test-people acc 0.782 @t=0.50 | 584s
+ep  29 | loss 0.160 active 0.68 | d+ 0.49 d- 1.60 | val acc 0.864 @t=0.68 | test-people acc 0.782 @t=0.69 | 604s
+ep  30 | loss 0.175 active 0.71 | d+ 0.50 d- 1.52 | val acc 0.851 @t=0.47 | test-people acc 0.759 @t=1.50 | 625s
+ep  31 | loss 0.156 active 0.67 | d+ 0.46 d- 1.63 | val acc 0.834 @t=1.05 | test-people acc 0.728 @t=0.94 | 645s
+ep  32 | loss 0.163 active 0.68 | d+ 0.44 d- 1.56 | val acc 0.884 @t=0.58 | test-people acc 0.772 @t=0.61 | 668s
+ep  33 | loss 0.146 active 0.62 | d+ 0.45 d- 1.77 | val acc 0.868 @t=0.35 | test-people acc 0.710 @t=1.80 | 689s
+ep  34 | loss 0.146 active 0.62 | d+ 0.44 d- 1.74 | val acc 0.859 @t=0.45 | test-people acc 0.771 @t=0.73 | 711s
+ep  35 | loss 0.142 active 0.60 | d+ 0.42 d- 1.80 | val acc 0.855 @t=0.70 | test-people acc 0.736 @t=0.92 | 734s
+ep  36 | loss 0.144 active 0.63 | d+ 0.42 d- 1.71 | val acc 0.857 @t=0.80 | test-people acc 0.824 @t=1.30 | 755s
+ep  37 | loss 0.130 active 0.59 | d+ 0.39 d- 1.84 | val acc 0.819 @t=0.47 | test-people acc 0.786 @t=1.00 | 777s
+ep  38 | loss 0.138 active 0.59 | d+ 0.37 d- 1.78 | val acc 0.915 @t=0.57 | test-people acc 0.737 @t=0.60 | 800s
+ep  39 | loss 0.129 active 0.58 | d+ 0.42 d- 1.87 | val acc 0.862 @t=0.88 | test-people acc 0.751 @t=1.34 | 821s
+ep  40 | loss 0.136 active 0.60 | d+ 0.42 d- 1.81 | val acc 0.847 @t=0.81 | test-people acc 0.784 @t=1.32 | 842s
+ep  41 | loss 0.117 active 0.54 | d+ 0.36 d- 1.93 | val acc 0.851 @t=0.54 | test-people acc 0.780 @t=1.12 | 864s
+ep  42 | loss 0.133 active 0.60 | d+ 0.39 d- 1.78 | val acc 0.863 @t=0.84 | test-people acc 0.756 @t=1.27 | 885s
+ep  43 | loss 0.115 active 0.53 | d+ 0.36 d- 1.97 | val acc 0.864 @t=0.62 | test-people acc 0.788 @t=1.26 | 909s
+ep  44 | loss 0.111 active 0.51 | d+ 0.35 d- 2.03 | val acc 0.870 @t=0.67 | test-people acc 0.773 @t=1.62 | 930s
+ep  45 | loss 0.112 active 0.53 | d+ 0.35 d- 1.99 | val acc 0.862 @t=0.89 | test-people acc 0.769 @t=1.27 | 951s
+ep  46 | loss 0.126 active 0.56 | d+ 0.37 d- 1.89 | val acc 0.871 @t=0.82 | test-people acc 0.771 @t=1.21 | 972s
+ep  47 | loss 0.107 active 0.50 | d+ 0.36 d- 2.09 | val acc 0.869 @t=0.80 | test-people acc 0.754 @t=1.45 | 993s
+ep  48 | loss 0.107 active 0.49 | d+ 0.35 d- 2.11 | val acc 0.866 @t=0.77 | test-people acc 0.767 @t=1.32 | 1014s
+ep  49 | loss 0.122 active 0.57 | d+ 0.37 d- 1.87 | val acc 0.862 @t=0.58 | test-people acc 0.777 @t=1.31 | 1035s
+ep  50 | loss 0.117 active 0.54 | d+ 0.37 d- 1.99 | val acc 0.875 @t=0.69 | test-people acc 0.761 @t=1.34 | 1056s
+
+saved best model (val acc 0.915) -> models/facenet_mini.pt
+log -> models/training_log.csv

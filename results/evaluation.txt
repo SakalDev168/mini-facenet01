@@ -1,0 +1,8 @@
+Test (unseen) people: 5, images: 50
+Threshold (from training validation): 0.57
+Verification  same-person pairs accepted (TAR): 64.9%  | different-person pairs wrongly accepted (FAR): 19.5%
+Mean distance  same person: 0.488   different people: 1.283
+Identification with 1 enrolled image(s)/person: rank-1 accuracy 57.8%  (45 probes)
+Identification with 3 enrolled image(s)/person: rank-1 accuracy 71.4%  (35 probes)
+Identification with 5 enrolled image(s)/person: rank-1 accuracy 68.0%  (25 probes)
+plots saved to results/
